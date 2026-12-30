@@ -1,7 +1,7 @@
 {
 	"id": "launch-readiness",
 	"name": "Launch Readiness",
-	"version": "1.0.0",
+	"version": "1.0.1",
 	"minAppVersion": "1.5.0",
 	"description": "Look at your home page the way a stranger, a chat app and a search engine get it, and write a note with what to mend before you launch.",
 	"author": "LaunchYay",
