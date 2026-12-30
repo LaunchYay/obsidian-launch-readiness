@@ -8,6 +8,7 @@
 		"moduleResolution": "node",
 		"isolatedModules": true,
 		"skipLibCheck": true,
+		"types": ["node"],
 		"lib": ["ES2021", "DOM"]
 	},
 	"include": ["src/**/*.ts"]
