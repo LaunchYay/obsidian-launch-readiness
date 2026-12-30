@@ -68,8 +68,9 @@ try:
             page.screenshot(path=str(out / '1-ask.png'))
             if address:
                 box.fill(address)
+            before = page.evaluate('app.workspace.getActiveFile().path')
             box.press('Enter')
-            page.wait_for_function("(was) => app.workspace.getActiveFile() && app.workspace.getActiveFile().path !== was", arg=page.evaluate('app.workspace.getActiveFile().path'), timeout=60000)
+            page.wait_for_function("(was) => app.workspace.getActiveFile() && app.workspace.getActiveFile().path !== was", arg=before, timeout=60000)
             page.wait_for_timeout(1500)
             return was, page.evaluate('app.workspace.getActiveFile().path'), page.evaluate('app.vault.read(app.workspace.getActiveFile())')
 
